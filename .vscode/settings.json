@@ -1,0 +1,14 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.jj": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/c:\\Users\\hp\\Documents\\KHERFI_LARBAOUI_ADB_Project\\report.aux": true,
+        "**/c:\\Users\\hp\\Documents\\KHERFI_LARBAOUI_ADB_Project\\report.log": true,
+        "**/c:\\Users\\hp\\Documents\\KHERFI_LARBAOUI_ADB_Project\\report.gz": true,
+        "**/c:\\Users\\hp\\Documents\\KHERFI_LARBAOUI_ADB_Project\\report.out": true
+    }
+}
