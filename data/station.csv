@@ -1,0 +1,6 @@
+station_id,station_code,station_name,city,latitude,longitude
+1,ST01,Algiers Station,Algiers,36.7538,3.0588
+2,ST02,Oran Station,Oran,35.6971,-0.6308
+3,ST03,Constantine Station,Constantine,36.365,6.6147
+4,ST04,Biskra Station,Biskra,34.8504,5.728
+5,ST05,Tamanrasset Station,Tamanrasset,22.785,5.5228

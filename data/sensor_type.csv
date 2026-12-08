@@ -1,0 +1,6 @@
+type_id,type_name,unit
+1,Temperature,°C
+2,Humidity,%
+3,Pressure,hPa
+4,Wind Speed,m/s
+5,Precipitation,mm

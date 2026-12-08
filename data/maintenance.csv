@@ -1,0 +1,31 @@
+maintenance_id,sensor_id,start_at,end_at,maintenance_type,description
+1,1,2026-07-04 09:00:00,2026-07-04 11:00:00,Cleaning,Clean the sensor and remove dust.
+2,2,2026-07-07 10:00:00,2026-07-07 13:00:00,Calibration,Check sensor readings and calibrate.
+3,3,2026-07-10 11:00:00,2026-07-10 12:00:00,Repair,Inspect and repair sensor connections.
+4,4,2026-07-03 12:00:00,2026-07-03 14:00:00,Replacement,Replace a faulty sensor component.
+5,5,2026-07-06 13:00:00,2026-07-06 16:00:00,Cleaning,Clean the sensor and remove dust.
+6,6,2026-07-09 14:00:00,2026-07-09 15:00:00,Calibration,Check sensor readings and calibrate.
+7,7,2026-07-02 08:00:00,2026-07-02 10:00:00,Repair,Inspect and repair sensor connections.
+8,8,2026-07-05 09:00:00,2026-07-05 12:00:00,Replacement,Replace a faulty sensor component.
+9,9,2026-07-08 10:00:00,2026-07-08 11:00:00,Cleaning,Clean the sensor and remove dust.
+10,10,2026-07-01 11:00:00,2026-07-01 13:00:00,Calibration,Check sensor readings and calibrate.
+11,11,2026-07-04 12:00:00,2026-07-04 15:00:00,Repair,Inspect and repair sensor connections.
+12,12,2026-07-07 13:00:00,2026-07-07 14:00:00,Replacement,Replace a faulty sensor component.
+13,13,2026-07-10 14:00:00,2026-07-10 16:00:00,Cleaning,Clean the sensor and remove dust.
+14,14,2026-07-03 08:00:00,2026-07-03 11:00:00,Calibration,Check sensor readings and calibrate.
+15,15,2026-07-06 09:00:00,2026-07-06 10:00:00,Repair,Inspect and repair sensor connections.
+16,16,2026-07-09 10:00:00,2026-07-09 12:00:00,Replacement,Replace a faulty sensor component.
+17,17,2026-07-02 11:00:00,2026-07-02 14:00:00,Cleaning,Clean the sensor and remove dust.
+18,18,2026-07-05 12:00:00,2026-07-05 13:00:00,Calibration,Check sensor readings and calibrate.
+19,19,2026-07-08 13:00:00,2026-07-08 15:00:00,Repair,Inspect and repair sensor connections.
+20,20,2026-07-01 14:00:00,2026-07-01 17:00:00,Replacement,Replace a faulty sensor component.
+21,21,2026-07-04 08:00:00,2026-07-04 09:00:00,Cleaning,Clean the sensor and remove dust.
+22,22,2026-07-07 09:00:00,2026-07-07 11:00:00,Calibration,Check sensor readings and calibrate.
+23,23,2026-07-10 10:00:00,2026-07-10 13:00:00,Repair,Inspect and repair sensor connections.
+24,24,2026-07-03 11:00:00,2026-07-03 12:00:00,Replacement,Replace a faulty sensor component.
+25,25,2026-07-06 12:00:00,2026-07-06 14:00:00,Cleaning,Clean the sensor and remove dust.
+26,1,2026-07-09 13:00:00,2026-07-09 16:00:00,Calibration,Check sensor readings and calibrate.
+27,2,2026-07-02 14:00:00,2026-07-02 15:00:00,Repair,Inspect and repair sensor connections.
+28,3,2026-07-05 08:00:00,2026-07-05 10:00:00,Replacement,Replace a faulty sensor component.
+29,4,2026-07-10 17:00:00,,Cleaning,Clean the sensor and remove dust.
+30,5,2026-07-10 16:00:00,,Calibration,Check sensor readings and calibrate.
